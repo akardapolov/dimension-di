@@ -54,7 +54,7 @@
     <mockito.version>5.18.0</mockito.version>
 
     <maven.surefire.plugin.version>3.5.3</maven.surefire.plugin.version>
-    <maven.compile.plugin.version>3.14.0</maven.compile.plugin.version>
+    <maven.compile.plugin.version>3.16.0</maven.compile.plugin.version>
     <maven.release.plugin.version>3.1.1</maven.release.plugin.version>
     <maven.source.plugin.version>3.3.1</maven.source.plugin.version>
     <maven.javadoc.plugin.version>3.12.0</maven.javadoc.plugin.version>
